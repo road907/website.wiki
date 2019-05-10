@@ -1,1 +1,0 @@
-1. Every Friday Evening :punch:
