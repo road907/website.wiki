@@ -1,12 +1,14 @@
-Welcome to the website wiki!
+Welcome to the wiki of Road907
 
-## Recent Target
-1. @shaolianbo: one article about linux package management , due date: 5/31
+# Recent Target
+#### shaolianbo
++ Post one article about linux package management , due date: 5/31
+#### fikgol
++ Start writing the first article about blockchain.
 
-2. @fikgol: one article about ?? , due date: ?
+#### Anster
++ todo
 
-3. @anster: one article about ??, due date: ?
+# Meetup
 
-## Meetup
-
-1. Every Friday Evening :punch:
+Every Friday Evening :punch:
